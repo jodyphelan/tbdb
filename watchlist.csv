@@ -49,7 +49,6 @@ Rv1129c,drug_resistance,isoniazid
 embA,drug_resistance,ethambutol
 rpoA,drug_resistance,rifampicin
 gyrA,drug_resistance,moxifloxacin
-ndh,drug_resistance,isoniazid
 bacA,drug_resistance,capreomycin
 sigE,drug_resistance,pyrazinamide
 Rv2752c,drug_resistance,ethambutol
@@ -70,7 +69,6 @@ glpK,drug_resistance,isoniazid
 fbiA,drug_resistance,delamanid
 Rv0565c,drug_resistance,ethionamide
 ccsA,drug_resistance,amikacin
-ndh,drug_resistance,ethionamide
 aftB,drug_resistance,ethambutol
 whiB6,drug_resistance,capreomycin
 mmpS5,drug_resistance,bedaquiline
@@ -108,7 +106,6 @@ Rv1129c,drug_resistance,levofloxacin
 whiB6,drug_resistance,kanamycin
 Rv2681,drug_resistance,capreomycin
 Rv2983,drug_resistance,clofazimine
-ndh,drug_resistance,delamanid
 rrs,drug_resistance,kanamycin
 hadA,drug_resistance,isoniazid
 pepQ,drug_resistance,clofazimine
@@ -117,4 +114,13 @@ atpE,drug_resistance,bedaquiline
 gyrB,drug_resistance,levofloxacin
 Rv0010c,drug_resistance,isoniazid
 fbiB,drug_resistance,clofazimine
-mmaA3,drug_resistance,isoniazid
+dfrA,drug_resistance,para_aminosalicylic_acid
+folC,drug_resistance,para_aminosalicylic_acid
+nadD,drug_resistance,imipenem
+nadD,drug_resistance,meropenem
+ribD,drug_resistance,para_aminosalicylic_acid
+rpoB,drug_resistance,rifabutin
+Rv2422,drug_resistance,imipenem
+Rv2422,drug_resistance,meropenem
+thyA,drug_resistance,para_aminosalicylic_acid
+Rv3253c,drug_resistance,para_aminosalicylic_acid
